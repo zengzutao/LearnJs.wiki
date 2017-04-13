@@ -1,9 +1,9 @@
 ### 介绍常用的工具：
-1.NODE版本控制
-(1)NVM: https://github.com/creationix/nvm
-(2)N: https://github.com/tj/n
+1.node版本控制
+(1)nvm: https://github.com/creationix/nvm
+(2)n: https://github.com/tj/n
 
-2.node.js包管理工具：
+2.node包管理工具：
 (1)npm(cnpm)：https://www.npmjs.com/(http://npm.taobao.org/)
 (2)yarn：https://yarnpkg.com/zh-Hans/
 
