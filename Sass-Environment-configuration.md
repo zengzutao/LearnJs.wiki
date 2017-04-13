@@ -1,6 +1,6 @@
 ### Sass环境配置（window）
 
-1.配置Ruby：下载安装 http://rubyinstaller.org/downloads/
+1.Ruby下载安装 http://rubyinstaller.org/downloads/
 
 2.镜像配置：
 
